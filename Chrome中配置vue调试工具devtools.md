@@ -8,8 +8,12 @@ vue-devtools是一款基于chrome游览器的插件，用于调试vue应用，�
 
 **1. 下载 vue-devtools 项目到本地**
 
-   打开 vue.js的官网 => 生态系统(工具) =>点击 Devools，跳转到 https://github.com/vuejs/vue-devtools  ，网速可以的话直接在本地的目录下 打开cmd， 贴上   **git clone https://github.com/vuejs/vue-devtools** ，不要关闭 cmd 窗口  
-这里我把创建的文件夹命名为  vue-devtools
+   打开 vue.js的官网 => 生态系统(工具) =>点击 Devools，跳转到了 https://github.com/vuejs/vue-devtools ；
+
+   网速可以的话直接在本地的目录下 打开cmd， 贴上   **git clone https://github.com/vuejs/vue-devtools** ，
+   如果网速不好就下载压缩包，本地解压也是一样的
+   不要关闭 cmd 窗口  
+   这里我把创建的文件夹命名为  vue-devtools
 
 **2. 使用命令 cd vue-devtools 进入项目，执行安装命令：npm install**
 
