@@ -49,6 +49,8 @@ npm ERR! A complete log of this run can be found in:
 npm ERR!     C:\Users\yanin\AppData\Roaming\npm-cache\_logs\2018-07-05T13_08_40_127Z-debug.log
 
 这个时候执行命令：
+
 npm install chromedriver --chromedriver_cdnurl=http://cdn.npm.taobao.org/dist/chromedriver
+
 成功后，再执行  npm install 就会成功
     
