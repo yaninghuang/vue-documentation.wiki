@@ -20,7 +20,9 @@ Babel 默认只转换新的 JavaScript 句法（syntax），而不转换新的 A
    
 2. 在入口文件main.js引入  =>  import 'babel-polyfill'
 
-   这一步完了之后，打开package.json, 在 devDependencies 部分里面多了一个   "babel-polyfill": "^6.26.0"  
+   这一步完了之后，打开package.json, 在 devDependencies 部分里面多了一个   
+
+   "babel-polyfill": "^6.26.0"  
 
    这说明安装成功了
 
