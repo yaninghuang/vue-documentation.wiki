@@ -6,6 +6,7 @@ vue-devtools是一款基于chrome游览器的插件，用于调试vue应用，�
 
 在网上翻了翻，总结了有两种方法安装；第一是直接从chrome商店直接下载安装，然后直接安装，只是这种下载需要翻墙，第二种就是手动安装，以下介绍手动安装的流程。
 **1. 下载 vue-devtools 项目到本地**
+
    打开 vue.js的官网 => 生态系统(工具) =>点击 Devools，跳转到 https://github.com/vuejs/vue-devtools  ，网速可以的话直接在本地的目录下 打开cmd， 贴上   **git clone https://github.com/vuejs/vue-devtools** ，不要关闭 cmd 窗口  
 这里我把创建的文件夹命名为  vue-devtools
 
@@ -19,6 +20,7 @@ vue-devtools是一款基于chrome游览器的插件，用于调试vue应用，�
 
 
 **下面是安装过程中遇到的问题：**
+
 在第二步不成功，并且给出错误提示：
 
 
