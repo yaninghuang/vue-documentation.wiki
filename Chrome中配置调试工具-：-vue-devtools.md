@@ -1,5 +1,6 @@
 
 **# 简介**
+
 vue-devtools是一款基于chrome游览器的插件，用于调试vue应用，这可以极大地提高我们的调试效率。
 下面就介绍一下vue-devtools的安装。
 
