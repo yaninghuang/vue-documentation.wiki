@@ -30,14 +30,22 @@ vue-devtools是一款基于chrome游览器的插件，用于调试vue应用，�
 
 
 npm ERR! code ELIFECYCLE
+
 npm ERR! errno 1
+
 npm ERR! chromedriver@2.40.0 install: `node install.js`
+
 npm ERR! Exit status 1
+
 npm ERR!
+
 npm ERR! Failed at the chromedriver@2.40.0 install script.
+
 npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
 
+
 npm ERR! A complete log of this run can be found in:
+
 npm ERR!     C:\Users\yanin\AppData\Roaming\npm-cache\_logs\2018-07-05T13_08_40_127Z-debug.log
 
 这个时候执行命令：
